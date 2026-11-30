@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://speed-stars-unblk.github.io/sitemap.xml

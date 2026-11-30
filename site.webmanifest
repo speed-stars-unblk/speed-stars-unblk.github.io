@@ -1,0 +1,26 @@
+{
+  "name": "Speed Stars Track Guide",
+  "short_name": "Speed Stars",
+  "description": "A fan guide to Speed Stars track events and race technique.",
+  "lang": "en",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#123d2c",
+  "background_color": "#edf4ee",
+  "icons": [
+    {
+      "src": "/assets/images/speed-stars-app-icon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/speed-stars-app-icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
